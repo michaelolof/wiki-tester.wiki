@@ -4,7 +4,7 @@ Vue Literal Compiler enables you write Single File Components in plain JavaScrip
 
 ## Guide
 
-* ### How It Works 
+* ### [How It Works](https://github.com/michaelolof/wiki-tester/wiki/How-It-Works) 
 
 * ### Installation
   * TypeScript
